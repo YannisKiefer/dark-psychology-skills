@@ -1,50 +1,26 @@
 ---
 name: frame-control
-description: Use this when you feel needy, the other side tests you, or you are losing control of the talk.
+description: Use this when someone presses for an immediate decision or tries to change agreed scope during negotiations.
 ---
 
 # Frame Control
 
-## The Big Idea
+Before replying, decide privately what you can accept and what you'll
+do if the deal falls through. A real alternative makes a bluff unnecessary.
 
-Who needs the deal less, controls the deal.
+## State the limit and the next step
 
-Needy people get squeezed. Calm people get paid.
+A supplier wants a signature before Friday's review.
 
-You can't fake this. You build it by having other options.
+> I need our designer to check the drawings on Friday. Can the quote
+> stay open until then? If it expires sooner, I'll pass.
 
-## The Moves
+Look for a trade before walking. If a supplier needs volume and you need
+storage space, offer the full quantity in smaller deliveries. Make the
+offer conditional on the schedule. Keep any unapproved changes private.
 
-1. **Answer once.**
-   Explain one time, short and clear.
-   They repeat the question? They're not confused. They're negotiating.
-   Answer shorter the second time.
+## Check your assumptions
 
-2. **Use silence.**
-   State your price. Stop typing.
-   The first person to talk again usually gives something up.
-
-3. **Slow down when they speed up.**
-   They say "today or forget it"? You get calmer.
-   Two panicked people make bad deals.
-
-4. **Use statements, not questions.**
-   "Your listing has three reviews hurting you." gets replies.
-   "Would you maybe be interested?" gets deleted.
-
-5. **Let small points go.**
-   Winning tiny arguments loses big deals.
-
-6. **Leave nice.**
-   "No stress either way. If it matters again, I'm easy to find."
-   Doors you don't slam open again on their own.
-
-## When It Backfires
-
-- Acting calm while having zero other deals. It shows in your reply speed.
-  Fix your pipeline first.
-- Silence as punishment. People feel the difference between calm and sulking.
-
-## One-Line Memory
-
-Calm comes from options. Build options, then the tone is free.
+A repeated question may mean the answer was unclear. Explain it again.
+A real deadline deserves a prompt answer. Avoid strategic delays, made-up
+alternatives and concessions you can't authorize.

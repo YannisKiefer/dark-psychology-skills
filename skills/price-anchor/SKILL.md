@@ -1,48 +1,33 @@
 ---
 name: price-anchor
-description: Use this when price comes up. Set the first number. Hold it. Move in structure, never in discounts.
+description: Use this when quoting a price, comparing offers, negotiating a discount or checking the total cost of a deal.
 ---
 
 # Price Anchor
 
-## The Big Idea
+Set an opening number you can explain. If scope or rates are missing,
+ask the seller privately. Keep their floor private.
 
-The first number spoken steers the whole talk.
+## Make the trade visible
 
-Cheap prices don't build trust. They ask "what's wrong with it?"
+Lead with the total for the requested period. Show quantity, currency,
+mandatory fees, renewal and any exclusions that change the comparison.
+Check the math. Flag unknown costs.
 
-## The Moves
+Suppose a shop charges $300 per page or $250 each for four booked together.
 
-1. **Say your number first. Flat voice.**
-   "$400. Your problem costs more than that every week."
-   Then stop typing.
+> Three pages cost $900. Four together cost $1,000.
+> The extra page adds $100 overall.
 
-2. **Discounts get earned. Never squeezed.**
-   "At five or more, it drops to $200 each because we batch them."
-   Now it's a plan they qualify for. Not a win they took from you.
+## When they push back
 
-3. **Every concession has a price.**
-   "I can do that if you confirm today."
-   Free discounts teach people to squeeze forever.
+Compare like for like. If two packages work for you, offer both. Change
+one thing the buyer cares about. For example, with approved rates:
 
-4. **Do the math for them.**
-   People don't calculate. They feel.
-   "Two lost customers a month pays for this in a week."
+> I can meet the $700 budget if you handle setup. With setup it's $850.
+> Which works better for your team?
 
-5. **Know your floor. Say no warmly below it.**
-   "That number doesn't work for what this takes."
-   Deals under your floor come back as refunds and bad stories.
+Check the trade against the buyer's constraints. If nothing fits, decline.
 
-6. **Never say your price is cheap.**
-   In scam-heavy markets, cheap reads as fake.
-
-## When It Backfires
-
-- Big number with no proof nearby. Sounds like a dreamer.
-  Show proof first, then the number.
-- Copying a competitor's low price. You lose money AND respect.
-- Explaining your costs. Explain their gain instead.
-
-## One-Line Memory
-
-Don't defend the number. Defend the story around it.
+A lower unit price can still mean a bigger bill. Never invent savings,
+lost revenue, expiring terms or a rival's fees.

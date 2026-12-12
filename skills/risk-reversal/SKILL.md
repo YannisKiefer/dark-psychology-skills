@@ -1,48 +1,27 @@
 ---
 name: risk-reversal
-description: Use this to close hesitant buyers. Move the risk from them to you. The strongest close in low-trust markets.
+description: Use this when explaining a trial, payment milestone, conditional fee, refund or guarantee to a hesitant buyer.
 ---
 
 # Risk Reversal
 
-## The Big Idea
+Ask what the buyer could lose. Look for an approved way to limit that
+loss. A smaller paid step can be clearer than a sweeping guarantee.
 
-Buyers don't fear the price.
-They fear paying and getting nothing.
+## Spell out both outcomes
 
-Everyone says "trust me".
-Almost nobody says "pay only if it works".
-The second one wins, because you can't fake it cheaply.
+Check the price, who decides, what counts as success, by when, and what
+happens if the test fails. Ask the seller for missing terms before drafting.
 
-## The Moves
+Suppose the buyer checks a single import on delivery.
 
-1. **Pay after result beats any guarantee.**
-   Money-back is words. Pay-later is structure.
-   "Nothing upfront. You see it done, then you pay."
+> Check the file on delivery. If all 200 records match, the test costs $60.
+> If any are missing or wrong, you owe $0.
 
-2. **Say it out loud.**
-   "You'd judge me by results anyway. I just put it in writing."
+## Watch the catch
 
-3. **One free demo at your cost.**
-   "First one is free. If it works, you pay for that one plus the rest."
-   Nothing converts a skeptic faster.
+A conditional fee isn't free. Payment after delivery still creates a bill.
+For a trial, include any automatic renewal, amount, date and cancellation
+step. For refunds, include the window, exclusions and how to ask.
 
-4. **Small steps for big doubt.**
-   "Batches of five. Each batch paid after you check it."
-   Trust grows in checked steps.
-
-5. **Even a NO leaves them ahead.**
-   Give something they keep: an audit, a checklist, real info.
-   "Wasted my time" becomes "still got value".
-
-6. **Only promise what you can carry.**
-   A risk reversal you can't honor is failure number one.
-
-## When It Backfires
-
-- Fine print. Conditions kill the effect. Keep it short enough to screenshot.
-- Using it on buyers who already said yes. Save it for the scared ones.
-
-## One-Line Memory
-
-Take their risk, and the deal closes itself.
+If you can't verify the policy, say so. Never create a guarantee to win a sale.

@@ -1,60 +1,29 @@
 ---
 name: client-archetypes
-description: Use this to match your tone to the buyer type. Six types. Same deal, different music.
+description: Use this when adapting a sales reply for a particular reader, decision maker or requested format.
 ---
 
 # Client Archetypes
 
-## The Big Idea
+Use the reader's stated needs. Keep the same facts, terms and caveats in
+every version. Skip personality labels.
 
-The same words close one buyer and kill the next.
+## Change the presentation
 
-First job in any chat: name the type. Then play their music.
+| They ask for | Lead with |
+|---|---|
+| Proof | One result they can check and its limits |
+| A quick answer | The decision and next step |
+| A comparison | Total cost for the same scope |
+| A change to a previous deal | Original terms and exact change |
+| A rollout | What repeats and who approves each site |
+| A summary to forward | Price, deliverables and exclusions safe to share |
 
-## The Six
+## Try the same deal twice
 
-**1. The Skeptic**
-Signs: scam questions, wants proof, short replies.
-Fear: being fooled.
-Play: lots of proof, zero hype, slow pace.
-"Fair guess. That's why you pay nothing until you've seen it work."
+For finance, "The $500 one-time fee covers setup. Hosting is separate."
 
-**2. The Panicked**
-Signs: exclamation marks, "emergency", "now".
-Fear: the bleeding.
-Play: calm plan fast. One action today.
-Don't raise prices on desperate people. Those become refunds.
+For operations, "We set it up. Your team handles hosting. Setup costs $500 once."
 
-**3. The Bargain Hunter**
-Signs: starts with price, low first number, compares quotes.
-Fear: overpaying.
-Play: let them earn a better rate with volume or commitment.
-One trade round max. Then hold.
-
-**4. The Old-Rules Buyer**
-Signs: "the last company did it differently".
-Fear: unfair change mid-deal.
-Play: agree first, facts second, one clean path forward.
-Never argue about who said what.
-
-**5. The Multi-Location Owner**
-Signs: says "we" and "our locations", thinks in systems.
-Fear: complexity.
-Play: one list, one approval, plan rates.
-
-**6. The Middleman**
-Signs: marketing words, resell questions, hides their client.
-Fear: losing margin.
-Play: volume pricing, neutral branding.
-Double secrecy. Middlemen leak context.
-
-## Kills
-
-- Slow answers lose Panicked buyers to whoever replies first.
-- Proof walls bore Bargain Hunters. They want numbers.
-- Small-shop talk insults Multi-Location owners.
-- Trusting a Middleman like a direct buyer invites leaks.
-
-## One-Line Memory
-
-Your rules never move. Your tone moves for everyone.
+If unsure, ask who will read it. Urgency, spelling and job title reveal
+little about someone's motives or spending power.

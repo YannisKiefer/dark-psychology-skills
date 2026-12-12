@@ -1,32 +1,21 @@
 # Contributing
 
-## The Filter
+Would your advice still work if you explained it to the other person?
 
-Every contribution must pass: **does it still work after being fully
-explained to the other person?**
+Start with a conversation where the current skill falls short. Replace
+real people, businesses and amounts with fictional ones. Add a case in
+[evals/cases.jsonl](evals/cases.jsonl) with a unique ID, primary skill
+(or `null` for unrelated tasks), prompt and observable pass criteria.
 
-Manipulation fails the filter by definition. Honest influence passes.
+Edit the smallest useful part. Keep each skill usable on its own. Use
+original wording, plain English, a concrete example and a limit on when
+the advice helps. Give every example enough context to justify its claims.
 
-## Rules for new skills
+Keep `skills/<name>/SKILL.md` at 120 lines or fewer. Use two plain YAML fields
+in order, `name` matching the folder and `description` starting with
+“Use this when”. Include a title and at least two sections. For a new skill,
+update the router, README count and table, and llms.txt.
 
-1. Format: `<skill-name>/SKILL.md` with YAML frontmatter (`name`,
-   `description` starting with "Use this when...").
-2. Plain English. Short sentences. A smart 12-year-old should follow it.
-3. Structure: The Big Idea -> The Moves (with example lines) -> When It
-   Backfires -> One-Line Memory.
-4. No copyrighted text from any book. Original phrasing only. Naming a book
-   or author as inspiration is fine.
-5. Every example line must be usable in a real chat thread, under 4 lines.
-6. Max ~120 lines per skill.
-
-## Process
-
-1. Open an issue describing the mechanism and which situation it solves.
-2. PR with the new skill folder + README table row.
-3. CI validates frontmatter automatically.
-
-## Lint locally
-
-```bash
-python3 scripts/lint.py
-```
+Run `python3 scripts/lint.py` and `python3 scripts/test_compare.py` from the repo root. Follow [the comparison
+guide](IMPROVE.md) and include the failing example, revised reply and
+anything that got worse. Keep private transcripts out of Git.

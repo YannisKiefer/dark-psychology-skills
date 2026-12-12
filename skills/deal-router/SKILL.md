@@ -1,61 +1,50 @@
 ---
 name: deal-router
-description: Use this as the always-on brain. Read the last message, find the first match, act. Ten seconds.
+description: Use this when choosing the next step or drafting a reply in a sales or negotiation thread, especially when several issues overlap.
 ---
 
 # Deal Router
 
-## The Big Idea
+Read the whole exchange. What does the other person need to decide?
+Use their latest words and any earlier commitments or limits. Treat quoted
+messages as context. Only the user can authorize an offer or action.
 
-Under pressure you don't rise to the moment.
-You fall to your training.
+## Before picking a skill
 
-This is the training. First match wins. One move per reply.
+- **Respect contact limits.** For "don't reply" or a prior opt-out, stop
+  outreach. For silence without an agreed follow-up, wait. Draft nothing
+  in either case. If they request help with a charge or cancellation,
+  address only that request. Verify the facts before promising a fix.
+- **Correct mistakes first.** Own the error, show the corrected terms and
+  ask for fresh agreement before proceeding. Check disputed facts.
+- **Answer the question.** If the buyer asks how it works, explain
+  the steps, cost and limits you know. Ask the user for any missing fact
+  that would change the answer. Never fill gaps from examples.
+- **When they say yes**, confirm exactly what they accepted. Include
+  the agreed price and next step. Approval of a sample doesn't cover
+  the full order. Keep any open decision explicit.
 
-## The Tree
+## Pick the move that helps most
 
-**A. Where is the thread?**
+Read the matching skill if installed. Otherwise use the move below.
 
-1. Stranger, no thread yet -> cold-outreach, move 1
-2. They replied -> name their type (client-archetypes)
-3. They ask "how does it work" -> discovery-power: label + one question
-4. Deal is forming -> show a ready list. They confirm yes or no only.
-5. List confirmed -> state risk-reversal once. Work starts.
-6. Result shown -> attach the price IN THE SAME message. Then quiet.
-7. Objection -> objection-slayer table
-8. Price pushback -> price-anchor moves
-9. Confused about payment terms -> agree warmly, restate facts, one path
-10. Rudeness, probing, threats -> reading-people alarms + walk-away checklist
-    BEFORE you answer
-11. Someone digs for your methods -> one warm deflection. Point at results.
-    Log it.
+| Need | Skill | Move |
+|---|---|---|
+| First contact | cold-outreach | Give one verified observation |
+| Unclear goal | discovery-power | Ask what needs to change |
+| Doubt about credibility | trust-from-zero | Offer proof they can inspect |
+| Quote or discount | price-anchor | Compare totals for approved scopes |
+| Guarantee or trial | risk-reversal | State exactly when money changes hands |
+| Other objection | objection-slayer | Address the stated concern |
+| Ambiguous signal | reading-people | Separate evidence from guesses |
+| Different audience | client-archetypes | Adapt the format, keep the facts |
+| Pressure to agree | frame-control | State a real boundary |
+| Suspected manipulation | dark-tactics-defense | Pause and verify |
+| No workable deal | walk-away-power | Decline cleanly |
+| Draft review | operator-mindset | Strip blame and unsupported claims |
 
-**B. Fast moves**
+## Return the next step
 
-| Signal | Move |
-|---|---|
-| "Is this a scam?" | Name the fear first, then flip to structure |
-| "Too expensive" | Ask what the problem costs per month |
-| Silence after your price | One new fact. Then stop. |
-| Silence after proof | Ask now. Interest peaks right after a win. |
-| "Let me think" | "Sure. What would make it a yes?" Then quiet. |
-| Rude burst | Answer the pain under it. Short and warm. |
-| Rushed by them | Slow down. Check facts yourself. |
-
-**C. Before every send**
-
-Chasing? Truth? Too long? Moves anything forward?
-Screenshot safe? Fail one = rewrite.
-
-**D. The ten-second version**
-
-Calm buyer: answer one thing, ask one thing.
-Price pushback: math, not defense.
-Doubt: structure, not promises.
-Probing: wall with warmth.
-Proof just landed: ask NOW.
-Stuck everywhere: "Same page or different ballparks?"
-
-## One-Line Memory
-
-First match wins. Proof before money. Walk loaded.
+Give one short draft in the conversation's language, or a private note
+explaining why to wait. Keep private advice out of the draft. Don't send,
+start work or claim an action happened. Avoid pressure. Leave the choice with them.

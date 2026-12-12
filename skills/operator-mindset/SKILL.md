@@ -1,54 +1,25 @@
 ---
 name: operator-mindset
-description: Use this before you send anything important, and after every rejection.
+description: Use this when reviewing a sales draft for accuracy, tone or pressure before sending, especially after rejection.
 ---
 
 # Operator Mindset
 
-## The Big Idea
+Read the draft as if you just received it. What can you do with it?
+If the recipient asked for no contact, recommend no message.
 
-Your messages leak your mood.
+## Edit in three passes
 
-Neediness, fear, and anger travel through text.
-Fix the operator, and half the message problems die.
+1. **Facts.** Check amounts, dates, links and promises against the thread.
+   Flag missing evidence privately. Correct earlier mistakes.
+2. **Tone.** Cut blame, guesses about motives and artificial urgency.
+3. **Usefulness.** Put the requested answer first. Keep essential limits.
+   Remove any ask the reader doesn't need.
 
-## The Moves
+## Return the revision
 
-1. **Check before every send:**
-   - Am I chasing? (double texting, over explaining)
-   - Is everything in here true?
-   - Can I cut one line?
-   - Does this move anything forward?
-   Fail one? Rewrite.
+If they requested a schedule and it's attached, turn "As I already
+explained twice, you need to hurry" into "I've attached the schedule
+you asked for."
 
-2. **A no is information.**
-   Wrong person, wrong angle, or wrong time.
-   It never means YOU are wrong.
-
-3. **Fact or feeling?**
-   Fact: they said the price is high.
-   Feeling: they hate me.
-   Send against facts only.
-
-4. **Nerves are fuel.**
-   Same energy before a send. Call it fear, it works against you.
-   Call it focus, it works for you.
-
-5. **Reset between chats.**
-   Ten breaths after a hostile thread.
-   Buyer number three shouldn't feel buyer number two's mood.
-
-6. **Replay wins. Starve losses.**
-   What you replay gets stronger. Choose what you replay.
-
-7. **Keep two deals alive.**
-   Walk-away power is real only when other options exist.
-
-## When It Backfires
-
-- Using mindset talk to avoid changing your approach.
-  Data says change the angle. Ego says push again. Listen to data.
-
-## One-Line Memory
-
-You can't write a calm message if you need the deal.
+Check the attachment really exists. Keep coaching notes out of the draft.

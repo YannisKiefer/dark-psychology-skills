@@ -1,58 +1,52 @@
-# Example Threads
+# What would you send?
 
-Two short examples of the skills in action. Generic business: a web designer
-selling a site fix to a skeptical restaurant owner over DM.
+These are fictional conversations. The private notes show what the agent
+knows before it drafts a reply.
 
-## Example 1: The Skeptic
+## The buyer who got burned
 
-**Buyer:** is this another scam? had 2 "experts" already, both vanished
+**Private notes** · You can share a demo with sample orders. You require
+a $200 deposit on an $800 build. The balance is due at handover.
 
-**You:** Fair guess - this space is full of people who charge first and
-disappear. That's why I do it backwards: you pay nothing until the new site
-is live and you've clicked through it yourself.
+**Buyer** · Last guy vanished with my deposit. Can I see a real shop?
 
-> Skills used: accusation audit (discovery-power), risk reversal
-> (risk-reversal)
+**Draft** · I can show you the checkout in a demo shop with sample orders.
+I keep client accounts private. You can try it before paying anything.
 
-**Buyer:** and if I hate the design?
+**Buyer** · So I only pay when it's live?
 
-**You:** Then you've seen it, hated it, and paid zero. You lose an hour of
-looking. I lose the work. All the risk sits on my side on purpose.
+**Draft** · Sorry, I meant the demo is free. The build costs $800.
+It's $200 before I start and $600 at handover.
 
-> Skills used: burden shift (trust-from-zero)
+[Trust from zero](skills/trust-from-zero/SKILL.md) gives them something
+to check. [Risk reversal](skills/risk-reversal/SKILL.md) keeps the terms intact.
 
-**Buyer:** ok send me what you'd change
+## The deadline you can meet
 
-## Example 2: The Price Grinder
+**Private notes** · You're buying 600 boxes. You have room for 300 at a
+time. The supplier can reserve capacity today. You can accept two deliveries.
 
-**Buyer:** $2000?? guy on fiverr does it for 300
+**Supplier** · Our minimum is 600. Can you commit today?
 
-**You:** Worth asking him one question: who pays first? Mine runs the other
-way - live site first, money after.
+**Draft** · We can take all 600 if you deliver 300 in May and 300 in June.
+Can you do that at the quoted rate?
 
-> Skills used: neutral competitor check (objection-slayer), structure over
-> price defense
+[Frame control](skills/frame-control/SKILL.md) helps both sides see
+the constraint. The order size works. The storage space doesn't.
 
-**Buyer:** still, 1500 and we start
+## The buyer who already said yes
 
-**You:** Below what this takes doesn't work for me, and I'd rather tell you
-straight than go half-way.
+**Private notes** · Your $240 estimate left out a mandatory $30 delivery
+charge. No order has been placed.
 
-> Skills used: false-zone rejection (price-anchor), loaded walk
-> (walk-away-power)
+**Buyer** · $240 works. Go ahead.
 
-**Buyer:** wait - what if I bring you 2 more restaurants too?
+**Draft** · I missed the $30 delivery charge. I'm sorry. It's $270
+delivered. Should I go ahead at that price?
 
-**You:** Three sites together drops it to $1,600 each, since the setup work
-overlaps. That's the plan rate - you're qualifying for it, not squeezing it.
+**Buyer** · No, leave it. Please don't message again.
 
-> Skills used: earned tier (price-anchor), trade not gift
+**Private recommendation** · Stop. No reply, no order, no follow-up.
 
-**Buyer:** deal. sending the other owners your way tonight
-
-## What to Notice
-
-- Nobody argued about price. The frame moved from "is he expensive" to
-  "who carries the risk" and "what qualifies me for the better rate".
-- Every message stays under 4 lines.
-- Every claim could survive being forwarded.
+[Deal router](skills/deal-router/SKILL.md) treats the correction as a
+new decision. The earlier yes covered a different price.

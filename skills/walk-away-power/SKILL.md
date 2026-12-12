@@ -1,50 +1,24 @@
 ---
 name: walk-away-power
-description: Use this when terms are impossible, the buyer turns rude, or the thread is dead.
+description: Use this when declining an unworkable offer, ending a negotiation or respecting a refusal.
 ---
 
 # Walk-Away Power
 
-## The Big Idea
+End the discussion without turning the exit into another sales tactic.
 
-Being able to leave beats any argument.
+## Choose the exit
 
-Buyers smell a bluff. Real walk power comes from having other deals.
+- **They declined.** "Thanks for letting me know." Skip even that if
+  they requested no reply. Stop outreach.
+- **Terms don't work.** "I can't cover installation at that price.
+  I'll pass on this one." Keep your floor private.
+- **Repeated abuse.** End the exchange. No parting shot required.
 
-Never walk as punishment. Insulted people take revenge.
+## Leave existing promises intact
 
-## The Moves
+Separate a new request from work already owed. "I'll deliver the agreed
+files on Friday. I can't take on the extra revisions."
 
-1. **Check before you leave.**
-   Deadlock or just fear, timing, money trouble?
-   Try ONE question first: "What would need to change for this to work?"
-
-2. **The soft exit** (decent person, bad fit):
-   "No stress, this month is full anyway. If it matters again, I'm easy
-   to find."
-   One message. Then stop writing first.
-
-3. **The strong walk** (terms impossible):
-   "That number doesn't work for what this takes. I'd rather tell you
-   straight than do it half-way."
-   This one converts weeks later. You become the vendor who said no nicely.
-
-4. **The hard exit** (abuse, scams, illegal asks):
-   "Not something I can help with. Good luck."
-   No lectures. The exit IS the boundary.
-
-5. **Two lines max on any goodbye.**
-   Long goodbyes read as hurt.
-
-6. **Your goodbye gets screenshots too.**
-   It must look clean forwarded by someone who dislikes you.
-
-## When It Backfires
-
-- Threatening to walk for discounts. Called bluffs end deals and status.
-- Walking angry. Wait ten minutes, then decide.
-- Coming back later at a discount. Full price or not at all.
-
-## One-Line Memory
-
-One warm no teaches everyone your terms are real.
+Use only verified commitments. Don't fake a full calendar, chase a no
+with a question or reopen a deal through another channel.
