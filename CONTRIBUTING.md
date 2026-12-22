@@ -1,21 +1,26 @@
 # Contributing
 
-Would your advice still work if you explained it to the other person?
+The best contribution is a conversation where a skill lost.
 
-Start with a conversation where the current skill falls short. Replace
-real people, businesses and amounts with fictional ones. Add a case in
-[evals/cases.jsonl](evals/cases.jsonl) with a unique ID, primary skill
-(or `null` for unrelated tasks), prompt and observable pass criteria.
+1. Open an issue with the situation, the reply you got and the reply you
+   wanted. Change names, companies and amounts.
+2. For a fix, add the case to a file in [evals](evals/README.md) before you edit
+   the skill, then show the score before and after.
 
-Edit the smallest useful part. Keep each skill usable on its own. Use
-original wording, plain English, a concrete example and a limit on when
-the advice helps. Give every example enough context to justify its claims.
+Rules for skill text:
 
-Keep `skills/<name>/SKILL.md` at 120 lines or fewer. Use two plain YAML fields
-in order, `name` matching the folder and `description` starting with
-“Use this when”. Include a title and at least two sections. For a new skill,
-update the router, README count and table, and llms.txt.
+- **One filter.** Does the move still work after you explain it to the other person?
+- **Mechanism, move, line, failure.** Why it works, what to do, how it sounds,
+  how it goes wrong. Cut anything a plain model already does.
+- **Examples are shapes.** Models copy example lines as if they were facts.
+  Read each one as if it were sent word for word by a stranger.
+- **Under 650 words.** Plain English. Original wording, no book text.
+- Never use a benchmark case as an example in a skill.
 
-Run `python3 scripts/lint.py` and `python3 scripts/test_compare.py` from the repo root. Follow [the comparison
-guide](IMPROVE.md) and include the failing example, revised reply and
-anything that got worse. Keep private transcripts out of Git.
+A new skill also needs a row in the [router](skills/deal-router/SKILL.md),
+[README](README.md) and [llms.txt](llms.txt). Then run:
+
+```bash
+python3 scripts/lint.py
+python3 scripts/test_bench.py
+```

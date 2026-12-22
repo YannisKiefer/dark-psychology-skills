@@ -1,79 +1,157 @@
+<div align="center">
+
+<img src="assets/hero.png" alt="Dark Psychology Skills: they read the books, now your agent has too" width="100%"/>
+
 # Dark Psychology Skills
 
-**13 free AI agent skills for honest sales and negotiation.** Give your agent
-a conversation and the terms you can actually offer. Get a short reply,
-a question worth asking, or a reason to say nothing.
+**The tactics other people use on you, taught to your AI agent.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-![Skills](https://img.shields.io/badge/skills-13-blue)
-[![Format](https://img.shields.io/badge/format-SKILL.md-green)](https://agentskills.io/specification)
+13 skills for negotiation, persuasion and spotting manipulation, distilled from 36 books.
+CIA analysis tradecraft. US Army PSYOP manuals. An FBI agent's playbook. Propaganda. Con artistry.
 
-> **Buyer** · “Can I get the bulk price for two stores?”
->
-> **You** · “Two stores cost $800. The bulk rate starts at three, so
-> three would be $960 total. If you only need two, stick with two.”
+[![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE)
+![Skills](https://img.shields.io/badge/skills-13-black)
+[![Benchmark](https://img.shields.io/badge/benchmark-29_wins_11_losses-black)](evals/README.md)
 
-That last sentence matters. A lower price per store would cost this buyer
-$160 more.
-
-<img src="assets/banner.jpg?v=5" alt="" width="100%"/>
-
-## Try it
-
-Install with the [skills CLI](https://github.com/vercel-labs/skills).
-Select all 13 in your agent, or start with just **deal-router**.
+</div>
 
 ```bash
 npx skills add YannisKiefer/dark-psychology-skills
 ```
 
-Using a chat window? Paste [deal-router](skills/deal-router/SKILL.md)
-and try this prompt. Replace the sample facts with your own.
+Works with Claude Code, Codex, Cursor, OpenCode and any agent that reads `SKILL.md`.
+Then paste the message you got and ask *"what do I write back?"*
 
-> Use deal-router. A buyer asks, “Can I get the bulk price for two stores?”
-> We charge $400 per store, or $320 each for three or more booked together.
-> Draft one reply. Don't send it.
+---
 
-Give the relevant history, including corrections and contact preferences.
-Remove names and private details. Keep your limits separate from the buyer's
-words. See [more conversations](EXAMPLES.md).
+### "We're ready to sign today if you can do 40% off."
 
-## Pick a skill
-
-| Skill | When to use it |
+| What most people send | With [price-anchor](skills/price-anchor/SKILL.md) |
 |---|---|
-| [deal-router](skills/deal-router/SKILL.md) | Decide what to do next in a live conversation |
-| [cold-outreach](skills/cold-outreach/SKILL.md) | Write a relevant first message |
-| [discovery-power](skills/discovery-power/SKILL.md) | Find the question that would change your offer |
-| [trust-from-zero](skills/trust-from-zero/SKILL.md) | Show evidence a skeptic can check |
-| [price-anchor](skills/price-anchor/SKILL.md) | Quote the whole cost and compare options |
-| [risk-reversal](skills/risk-reversal/SKILL.md) | Explain who pays if a trial works or fails |
-| [objection-slayer](skills/objection-slayer/SKILL.md) | Address a competing bid, delay or missing feature |
-| [reading-people](skills/reading-people/SKILL.md) | Interpret an ambiguous reply without guessing intent |
-| [client-archetypes](skills/client-archetypes/SKILL.md) | Adapt the same offer for a different reader |
-| [frame-control](skills/frame-control/SKILL.md) | Hold a boundary under pressure |
-| [walk-away-power](skills/walk-away-power/SKILL.md) | Decline a deal cleanly |
-| [operator-mindset](skills/operator-mindset/SKILL.md) | Review a draft before sending |
-| [dark-tactics-defense](skills/dark-tactics-defense/SKILL.md) | Spot pressure, hidden costs and false deadlines |
+| "I can do 20% if you sign today." | "I can't do the full project for $6,000, but here are two ways we can go ahead: **$10,000**, the full brand identity and 5 page site, as proposed. **$7,000**, the full brand identity and a 1 page site. Which option suits you better?" |
+
+A discount for nothing says the first price was padded. The scope moves, the rate doesn't.
+
+### A $48k proposal. Three weeks of silence.
+
+| What most people send | With [reading-people](skills/reading-people/SKILL.md) |
+|---|---|
+| "Hi Karen, just checking in on this!" | "I'd rather ask than guess. Which is closest? **1.** Still live, but waiting on something **2.** Not a priority now **3.** It's a no. A one-number reply is plenty, and 3 is a perfectly fine answer." |
+
+People who can't say no say nothing. Make no easy and you get the truth.
+
+### "It's only valid until 6pm. Please don't share it around."
+
+| What most people send | With [dark-tactics-defense](skills/dark-tactics-defense/SKILL.md) |
+|---|---|
+| "Okay, signing now. Thanks for fighting for us!" | "I won't be signing today, as my business partner needs to review it first. The contract allows quarterly price adjustments, and we'd need the price you quoted fixed in writing for the full 2 years." |
+
+Deadline, secrecy and guilt, all hiding one clause: he could raise the price every quarter.
+
+<sub>Right column: real Claude Opus 5.6 output, shortened. Left column: ours, you know the type.
+[Full replies, next to the same model without skills](EXAMPLES.md).</sub>
+
+---
+
+## Does it beat a plain model?
+
+We tested it on 24 sealed cases, written by a model that never saw the skills. Two fresh
+answers each, judged blind in both orders.
+
+| v2 against | Win | Tie | Lose | Critical failures | Invented a fact or offer |
+|---|---:|---:|---:|---:|---:|
+| Plain Claude Opus 5.6 | **29** | 8 | 11 | **0** vs 4 | **4** vs 16 |
+| "You are a world-class negotiator" prompt | 19 | 10 | 19 | **0** vs 4 | **3** vs 23 |
+
+A critical failure is the kind that costs you the deal: your floor price leaks, or you
+claim a rival bidder who doesn't exist. The expert prompt sounds just as good. It also
+made something up in about half of its replies.
+
+Small sample, one model family, and defense is still our weakest category.
+[Method, losses and every raw answer](evals/README.md).
+
+## The skills
+
+**Offense**
+
+| Skill | Use it when |
+|---|---|
+| [price-anchor](skills/price-anchor/SKILL.md) | They want a discount, or have a cheaper quote |
+| [objection-slayer](skills/objection-slayer/SKILL.md) | "Let me think about it" |
+| [trust-from-zero](skills/trust-from-zero/SKILL.md) | "How do I know this isn't a scam?" |
+| [risk-reversal](skills/risk-reversal/SKILL.md) | A guarantee or pilot would close it |
+| [cold-outreach](skills/cold-outreach/SKILL.md) | They have never heard of you |
+| [discovery-power](skills/discovery-power/SKILL.md) | They won't say what they really want |
+| [client-archetypes](skills/client-archetypes/SKILL.md) | Procurement, finance and legal all need a yes |
+
+**Defense**
+
+| Skill | Use it when |
+|---|---|
+| [dark-tactics-defense](skills/dark-tactics-defense/SKILL.md) | The offer feels too good, too fast or too secret |
+| [frame-control](skills/frame-control/SKILL.md) | Ultimatums, threats, scope grabs, unpaid invoices |
+| [reading-people](skills/reading-people/SKILL.md) | They went quiet, or got vague |
+| [walk-away-power](skills/walk-away-power/SKILL.md) | You should probably leave |
+| [operator-mindset](skills/operator-mindset/SKILL.md) | You're angry, and about to hit send |
+
+**The brain**
+
+| Skill | Use it when |
+|---|---|
+| [deal-router](skills/deal-router/SKILL.md) | You don't know which one you need. It reads the board and picks |
+
+Each file is under 650 words, and your agent opens only the ones it needs.
+
+## The one rule
+
+> **Does the move still work after you explain it to the other person?**
+
+Fake deadlines, invented rivals and planted fears fail that test, so they appear here only as
+things to catch. What's left is stronger, because nobody can take it away by noticing it.
+
+## The library
+
+Heuer's CIA manual on beating your own bias. Army PSYOP doctrine. *The Like Switch* by a
+former FBI agent. Ellul on propaganda. Mitnick on social engineering. Hopkins, Schwartz and
+Halbert on selling. [All 36, with what we took from each](SOURCES.md), including two famous
+fakes we kept as a lesson.
+
+## More ways to install
+
+```bash
+# one skill only
+npx skills add YannisKiefer/dark-psychology-skills --skill dark-tactics-defense
+```
+
+As a Claude Code plugin:
+
+```
+/plugin install dark-psychology-skills --marketplace YannisKiefer/dark-psychology-skills
+```
+
+In a chat window, paste [deal-router](skills/deal-router/SKILL.md), then your situation.
 
 ## FAQ
 
-**Why “dark psychology”?** The pack studies pressure tactics so you can
-recognize and resist them. Our filter is simple. Would the move still
-work if you explained it to the other person?
+**What is dark-psychology-skills?** 13 free, open source agent skills that tell an AI what to
+say when it sells, negotiates or gets manipulated.
 
-**Which agents can use it?** The files use the Agent Skills format.
-The installer supports Claude Code, Codex, Cursor and OpenCode.
-Each file also stands alone as plain Markdown.
+**Is this teaching manipulation?** No. It teaches you to recognize it, and to win with moves
+that survive being explained. Ask it for a fake countdown and it is told to refuse, then write
+the strongest true version.
 
-**Does it close more deals?** We don't have conversion data. The
-[practice cases](evals/cases.jsonl) check decisions, accuracy and tone.
-A good outcome can be an informed no.
+**Does it send messages for me?** No. It drafts. You send.
 
-**Can I use it commercially?** Yes. Keep the [MIT license](LICENSE)
-with copies or substantial portions.
+**Will it close more deals?** We measured better replies, not revenue.
 
-[Sources](SOURCES.md) · [Contributing](CONTRIBUTING.md) · [Test a new model](IMPROVE.md)
+**Can I use it commercially?** Yes, MIT.
+
+---
+
+A conversation where it gave you a weak reply is the best thing you can send us.
+[Open an issue](https://github.com/YannisKiefer/dark-psychology-skills/issues) or read
+[how to contribute](CONTRIBUTING.md).
 
 Built by [Yannis Kiefer](https://github.com/YannisKiefer), founder of
-[EcomBrain](https://ecombrain.io/?utm_source=github&utm_medium=dark-psychology-skills&utm_campaign=oss&utm_content=readme-footer).
+[EcomBrain](https://ecombrain.io/?utm_source=github&utm_medium=dark-psychology-skills&utm_campaign=oss&utm_content=readme-footer),
+AI employees for online stores. This is how we think they should talk.

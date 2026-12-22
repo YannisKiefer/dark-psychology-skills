@@ -1,0 +1,9 @@
+{
+  "name": "dark-psychology-skills",
+  "version": "2.0.0",
+  "description": "13 negotiation, persuasion and manipulation-defense skills distilled from 36 books.",
+  "author": { "name": "Yannis Kiefer", "url": "https://github.com/YannisKiefer" },
+  "homepage": "https://github.com/YannisKiefer/dark-psychology-skills",
+  "license": "MIT",
+  "keywords": ["negotiation", "persuasion", "sales", "dark-psychology", "manipulation-defense"]
+}
