@@ -1,31 +1,31 @@
 # dark-psychology-skills
 
-> 13 MIT-licensed Agent Skills for honest negotiation, persuasion, sales outreach and defense against manipulation. Start with deal-router. Supply verified terms and relevant history. Review drafts before sending.
+> 13 free, MIT-licensed agent skills (SKILL.md) for negotiation, persuasion, sales and spotting manipulation, distilled from 36 books. They work in Claude Code, Codex, Cursor, OpenCode and any agent that reads Markdown. Install with `npx skills add YannisKiefer/dark-psychology-skills`. Start with deal-router. The skills draft replies and never send them. Fake urgency, invented rivals and other deception appear only as things to detect and refuse.
 
 ## Skills
 
-- [deal-router](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/deal-router/SKILL.md): Decide what to do next in a live conversation
-- [cold-outreach](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/cold-outreach/SKILL.md): Write a relevant first message
-- [discovery-power](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/discovery-power/SKILL.md): Find the question that would change your offer
-- [trust-from-zero](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/trust-from-zero/SKILL.md): Show evidence a skeptic can check
-- [price-anchor](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/price-anchor/SKILL.md): Quote the whole cost and compare options
-- [risk-reversal](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/risk-reversal/SKILL.md): Explain who pays if a trial works or fails
-- [objection-slayer](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/objection-slayer/SKILL.md): Address a competing bid, delay or missing feature
-- [reading-people](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/reading-people/SKILL.md): Interpret an ambiguous reply without guessing intent
-- [client-archetypes](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/client-archetypes/SKILL.md): Adapt the same offer for a different reader
-- [frame-control](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/frame-control/SKILL.md): Hold a boundary under pressure
-- [walk-away-power](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/walk-away-power/SKILL.md): Decline a deal cleanly
-- [operator-mindset](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/operator-mindset/SKILL.md): Review a draft before sending
-- [dark-tactics-defense](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/dark-tactics-defense/SKILL.md): Spot pressure, hidden costs and false deadlines
+- [deal-router](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/deal-router/SKILL.md): You don't know which one you need
+- [price-anchor](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/price-anchor/SKILL.md): They want a discount, or have a cheaper quote
+- [objection-slayer](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/objection-slayer/SKILL.md): "Let me think about it"
+- [trust-from-zero](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/trust-from-zero/SKILL.md): "How do I know this isn't a scam?"
+- [risk-reversal](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/risk-reversal/SKILL.md): A guarantee or pilot would close it
+- [cold-outreach](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/cold-outreach/SKILL.md): They have never heard of you
+- [discovery-power](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/discovery-power/SKILL.md): They won't say what they really want
+- [client-archetypes](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/client-archetypes/SKILL.md): Procurement, finance and legal all need a yes
+- [dark-tactics-defense](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/dark-tactics-defense/SKILL.md): The offer feels too good, too fast or too secret
+- [frame-control](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/frame-control/SKILL.md): Ultimatums, threats, scope grabs, unpaid invoices
+- [reading-people](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/reading-people/SKILL.md): They went quiet, or got vague
+- [walk-away-power](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/walk-away-power/SKILL.md): You should probably leave
+- [operator-mindset](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/skills/operator-mindset/SKILL.md): You're angry, and about to hit send
 
 ## Docs
 
-- [README](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/README.md): install and FAQ
-- [EXAMPLES](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/EXAMPLES.md): fictional sales and supplier conversations
-- [SOURCES](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/SOURCES.md): research and original reading list
-- [IMPROVE](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/IMPROVE.md): repeatable model comparison and update prompt
+- [README](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/README.md): examples, benchmark summary, install and FAQ
+- [Benchmark](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/evals/README.md): skills against a plain model on 24 sealed cases, with method, losses and raw answers
+- [Examples](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/EXAMPLES.md): three full replies with and without the skills
+- [Sources](https://github.com/YannisKiefer/dark-psychology-skills/blob/main/SOURCES.md): all 36 books, what each contributed and which are disputed
 
 ## Author
 
-- [Yannis Kiefer](https://github.com/YannisKiefer): author of these skills
-- [EcomBrain](https://ecombrain.io/?utm_source=github&utm_medium=dark-psychology-skills&utm_campaign=oss&utm_content=llms-txt): the author's company
+- [Yannis Kiefer](https://github.com/YannisKiefer): author
+- [EcomBrain](https://ecombrain.io/?utm_source=github&utm_medium=dark-psychology-skills&utm_campaign=oss&utm_content=llms-txt): the author's company, AI employees for online stores

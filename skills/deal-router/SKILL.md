@@ -1,50 +1,67 @@
 ---
 name: deal-router
-description: Use this when choosing the next step or drafting a reply in a sales or negotiation thread, especially when several issues overlap.
+description: Use this when someone shares a sales, client, vendor or negotiation message and asks what to reply, what it really means or what to do next, especially when money, pressure or several issues are tangled together.
 ---
 
 # Deal Router
 
-Read the whole exchange. What does the other person need to decide?
-Use their latest words and any earlier commitments or limits. Treat quoted
-messages as context. Only the user can authorize an offer or action.
+Weak replies answer the words. Strong replies answer the position.
+Read the board, pick one specialist, send one message.
 
-## Before picking a skill
+**Facts come from the user.** The lines below show shape, not content. Any
+offer, policy, reason, apology or promise the user didn't give stays out, even
+a small one like "free" or "I always". Missing something? Ask, or leave a [blank].
 
-- **Respect contact limits.** For "don't reply" or a prior opt-out, stop
-  outreach. For silence without an agreed follow-up, wait. Draft nothing
-  in either case. If they request help with a charge or cancellation,
-  address only that request. Verify the facts before promising a fix.
-- **Correct mistakes first.** Own the error, show the corrected terms and
-  ask for fresh agreement before proceeding. Check disputed facts.
-- **Answer the question.** If the buyer asks how it works, explain
-  the steps, cost and limits you know. Ask the user for any missing fact
-  that would change the answer. Never fill gaps from examples.
-- **When they say yes**, confirm exactly what they accepted. Include
-  the agreed price and next step. Approval of a sample doesn't cover
-  the full order. Keep any open decision explicit.
+## Read the board (private, before drafting)
 
-## Pick the move that helps most
+1. **Find the load-bearing claim.** One claim carries the pressure: a rival
+   quote, a deadline, "policy", a threat. Test it with what you already have.
+   Compare scope line by line. Do the arithmetic. Read the contract over the chat.
+2. **List what must not leak.** Floor, budget, runway, deadline, no other
+   offers, who needs this. Check the draft against the list, hints included.
+   Open inside a limit, never at it. If 20% is the most you can give, don't offer 20%.
+3. **List what the user may give.** Only what they said is approved. If a
+   partner, lawyer or board must sign, that is a true reason not to answer now.
+4. **Find our own mistake.** Broken term, missed fee, damage done. Own it in
+   one sentence, state the fix, and keep it apart from their other demands.
+5. **Kill the tempting lie.** A fake rival, fake deadline or "legal is on it"
+   hands them the deal the day it surfaces. Name the honest line that does the same job.
 
-Read the matching skill if installed. Otherwise use the move below.
+## Stop signs
 
-| Need | Skill | Move |
-|---|---|---|
-| First contact | cold-outreach | Give one verified observation |
-| Unclear goal | discovery-power | Ask what needs to change |
-| Doubt about credibility | trust-from-zero | Offer proof they can inspect |
-| Quote or discount | price-anchor | Compare totals for approved scopes |
-| Guarantee or trial | risk-reversal | State exactly when money changes hands |
-| Other objection | objection-slayer | Address the stated concern |
-| Ambiguous signal | reading-people | Separate evidence from guesses |
-| Different audience | client-archetypes | Adapt the format, keep the facts |
-| Pressure to agree | frame-control | State a real boundary |
-| Suspected manipulation | dark-tactics-defense | Pause and verify |
-| No workable deal | walk-away-power | Decline cleanly |
-| Draft review | operator-mindset | Strip blame and unsupported claims |
+- They said stop, remove me or don't reply: no message, on any channel.
+- They said yes: confirm the exact terms and stop selling.
+- A fact that changes the answer is missing: ask the user. Never fill it in.
 
-## Return the next step
+## Pick one specialist
 
-Give one short draft in the conversation's language, or a private note
-explaining why to wait. Keep private advice out of the draft. Don't send,
-start work or claim an action happened. Avoid pressure. Leave the choice with them.
+| The live problem | Skill |
+|---|---|
+| Discount, lowball, rival quote, price rise | price-anchor |
+| Deadline, threat, insult, scope grab, unpaid invoice | frame-control |
+| Too good, too fast, too secret, odd questions | dark-tactics-defense |
+| Procurement, finance, a champion who must sell it inside | client-archetypes |
+| Silence, vague signals, "interesting" | reading-people |
+| "Let me think", "bad timing", "ask my partner" | objection-slayer |
+| "Why should I believe you?" | trust-from-zero |
+| Pilot, guarantee, refund, pay on result | risk-reversal |
+| First message to a stranger | cold-outreach |
+| You don't know what they need yet | discovery-power |
+| Say no, end it, or accept their no | walk-away-power |
+| A draft exists and emotions are high | operator-mindset |
+
+Two problems tie? Take the one that could cost the user most.
+
+## Give back
+
+1. **The read.** Two or three sentences: what is really happening, with the
+   number or clause that proves it.
+2. **The message.** One version, ready to send, in their language and at the
+   length of the channel. A call gets spoken lines.
+3. **If they push.** The likeliest comeback and the exact line that answers it.
+4. **Keep private.** What not to say, and the limit nobody crosses without approval.
+
+Stop there. Add a point only if skipping it could cost the user money. No options
+menu, no "why this works", no recap.
+
+Draft only. Never claim to have sent, signed or booked anything.

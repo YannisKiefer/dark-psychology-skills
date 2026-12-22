@@ -1,0 +1,11 @@
+{
+  "name": "yanniskiefer",
+  "owner": { "name": "Yannis Kiefer" },
+  "plugins": [
+    {
+      "name": "dark-psychology-skills",
+      "source": "./",
+      "description": "13 negotiation, persuasion and manipulation-defense skills distilled from 36 books."
+    }
+  ]
+}
