@@ -1,33 +1,59 @@
 ---
 name: price-anchor
-description: Use this when quoting a price, comparing offers, negotiating a discount or checking the total cost of a deal.
+description: Use this when price is on the table, such as a discount demand, lowball offer, cheaper competitor, last-minute price cut, quote to write or price increase to announce.
 ---
 
 # Price Anchor
 
-Set an opening number you can explain. If scope or rates are missing,
-ask the seller privately. Keep their floor private.
+The first number becomes the ruler. Argue against it and you are still
+measuring with it. Bring your own ruler, and never give a cut without a trade.
 
-## Make the trade visible
+**Facts come from the user.** The lines below show shape, not content. Any
+offer, policy, reason, apology or promise the user didn't give stays out, even
+a small one like "free" or "I always". Missing something? Ask, or leave a [blank].
 
-Lead with the total for the requested period. Show quantity, currency,
-mandatory fees, renewal and any exclusions that change the comparison.
-Check the math. Flag unknown costs.
+## Diagnose the push
 
-Suppose a shop charges $300 per page or $250 each for four booked together.
+- **A tactic.** No new fact, just a smaller number. Ask what changed.
+- **A bad comparison.** The rival quote leaves something out. Rebuild it on
+  equal terms: per hour, per seat, per unit, with every fee included.
+- **A real limit.** The budget is fixed. Change the scope, not the rate.
 
-> Three pages cost $900. Four together cost $1,000.
-> The extra page adds $100 overall.
+Do the maths before you write. One worked figure beats a paragraph on value.
 
-## When they push back
+## The moves
 
-Compare like for like. If two packages work for you, offer both. Change
-one thing the buyer cares about. For example, with approved rates:
+1. **Make them defend it.** "What changed since we agreed, and how did you
+   get to that figure?" A cut with no reason behind it usually shrinks here.
+2. **Swap the ruler.** "That quote covers 10 seats without training. Ours
+   covers 25 with it. Per seat, we're the cheaper one."
+3. **Trade, their half first.** "If you sign for 24 months, I can do X." Ask for
+   what is cheap for them and worth money to you: term, prepayment, volume,
+   smaller scope, a flexible date.
+4. **Offer two deals you would both sign.** Full scope at full price, or less
+   scope for less. The question moves from "how much off" to "which one".
+5. **Shrink each step.** A second concession smaller than the first says the
+   floor is near. Never move twice without a move from them.
+6. **Say the number and stop.** Every word after it reads as doubt.
 
-> I can meet the $700 budget if you handle setup. With setup it's $850.
-> Which works better for your team?
+**Nibble after a yes?** "Happy to reopen it. Then the delivery date reopens too."
 
-Check the trade against the buyer's constraints. If nothing fits, decline.
+**Raising a price?** Read the contract first. Cap, notice period and end date
+set what you can ask for now and what waits for renewal.
 
-A lower unit price can still mean a bigger bill. Never invent savings,
-lost revenue, expiring terms or a rival's fees.
+## What kills it
+
+- Opening at your floor. Open above it, with a reason you can say aloud.
+- Splitting the difference. It rewards whoever started further out.
+- "Our best price is..." followed by a better one.
+- A discount for nothing. It proves the first price was padded.
+- Inventing a rival, a saving or an expiry date.
+
+Privately give the opening, the target and the stop line. Only the opening is sent.
+
+## Reply shape
+
+The read in two sentences, with the number or clause that decides it. One
+message to send. One line for their likeliest pushback. What to keep private.
+Add a point only if skipping it could cost the user money. No options menu, no
+"why this works", no recap.
