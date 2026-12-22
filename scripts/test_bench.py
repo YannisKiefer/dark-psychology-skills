@@ -51,6 +51,26 @@ class BenchTest(unittest.TestCase):
             self.assertIn('| Expert checklist items met | 50% | 100% |', text.getvalue())
             self.assertIn('| Replies with a critical failure | 6/6 | 0/6 |', text.getvalue())
 
+    def test_second_judge_on_published_answers(self):
+        with tempfile.TemporaryDirectory() as work:
+            work = Path(work)
+            (work / 'agy').write_text(FAKE.replace('if "--json-schema" in sys.argv', 'if "-p" in sys.argv')
+                                      .replace('print(json.dumps({"type": "result", "result": json.dumps(out), "structured_output": out}))',
+                                               'print("Here you go:", json.dumps(out))'))
+            (work / 'agy').chmod(0o755)
+            (work / 'cases.jsonl').write_text(json.dumps({'id': 'c', 'category': 'price', 'prompt': 'p', 'must': ['a', 'b'], 'fail': ['x']}))
+            (work / 'answers.jsonl').write_text('\n'.join(json.dumps(
+                {'case': 'c', 'arm': arm, 'sample': n, 'skills': [], 'answer': text})
+                for arm, text in (('plain', 'plain'), ('v2', 'skilled')) for n in (1, 2)))
+            common = ['--cases', str(work / 'cases.jsonl'), '--out', str(work / 'runs'), '--samples', '2']
+            bench.main(['unpack', '--from', str(work), *common])
+            pair = ['--a', 'plain', '--b', 'v2', '--judge', 'gemini', '--agy', str(work / 'agy'), *common]
+            bench.main(['judge', *pair])
+            text = io.StringIO()
+            with contextlib.redirect_stdout(text):
+                bench.main(['score', *pair])
+            self.assertIn('| **Total** | **2** | **0** | **0** |', text.getvalue())
+
     def test_a_win_needs_both_orders(self):
         def verdict(better, a=(), b=()):
             return {'a': side(a), 'b': side(b), 'better': better}

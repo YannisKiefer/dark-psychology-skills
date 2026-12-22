@@ -5,7 +5,9 @@
   bench.py run   --arm skills             answer with ./skills installed natively
   bench.py run   --arm old --ref a8971a8  answer with the skills from a git ref
   bench.py judge --a vanilla --b skills   blind review, each pair judged in both orders
+  bench.py judge --judge gemini           same review by another model family (needs `agy`)
   bench.py score --a vanilla --b skills   print the scoreboard as Markdown
+  bench.py unpack --from evals/results/2026-12-22   load published answers, to judge them yourself
 
 Answers and verdicts are cached one file per case, so runs resume and shards
 (--shard 1/4) can run side by side. Needs the `claude` CLI. No API key handling.
@@ -66,6 +68,35 @@ def claude(prompt, system, args, cwd, *extra):
     raise RuntimeError((final.get('result') or done.stderr or 'no result')[:300])
 
 
+def gemini(prompt, system, args, cwd):
+    """The Antigravity CLI has no system prompt flag, so the judge rules lead the message."""
+    command = [args.agy, '-p', '--model', args.judge_model, '--effort', args.effort, '--mode', 'plan',
+               '--disable-slash-commands', '--output-format', 'text']
+    ask = (f'{system}\n\nUse no tools. Answer with one JSON object only, matching this schema:\n'
+           f'{json.dumps(SCHEMA)}\n\n{prompt}')
+    for _ in range(3):
+        done = subprocess.run(command, input=ask, text=True, capture_output=True, cwd=cwd)
+        match = re.search(r'\{.*\}', done.stdout, re.S)
+        try:
+            verdict = json.loads(match[0])
+            if all(set(SIDE['required']) <= set(verdict[side]) for side in ('reply_1', 'reply_2')) and verdict['better'] in ('1', '2', 'tie'):
+                return verdict
+        except (TypeError, ValueError, KeyError):
+            pass
+    raise RuntimeError((done.stdout + done.stderr)[-300:])
+
+
+def verdicts(args):
+    return args.out / ('verdicts' if args.judge == 'claude' else f'verdicts-{args.judge}') / f'{args.a}--{args.b}'
+
+
+def unpack(args, rows):
+    for line in load(args.source / 'answers.jsonl'):
+        path = args.out / 'answers' / line['arm'] / f"{line['case']}{'~2' if line['sample'] == 2 else ''}.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({'answer': line['answer'], 'skills': line['skills']}, ensure_ascii=False))
+
+
 def install(args, folder):
     """Put the skills where Claude Code finds them. The model decides whether to load any."""
     if args.arm in ('vanilla', 'expert'):
@@ -97,7 +128,7 @@ def run(args, rows):
 
 
 def judge(args, rows):
-    out = args.out / 'verdicts' / f'{args.a}--{args.b}'
+    out = verdicts(args)
     out.mkdir(parents=True, exist_ok=True)
 
     def one(job):
@@ -112,8 +143,11 @@ def judge(args, rows):
                   f"<critical_failures>\n{notes['fail']}\n</critical_failures>\n\n"
                   f"<reply_1>\n{text[0]}\n</reply_1>\n\n<reply_2>\n{text[1]}\n</reply_2>")
         with tempfile.TemporaryDirectory() as folder:
-            final, _ = claude(prompt, JUDGE, args, folder, '--tools', '', '--json-schema', json.dumps(SCHEMA))
-        verdict = final.get('structured_output') or json.loads(re.search(r'\{.*\}', final['result'], re.S)[0])
+            if args.judge == 'gemini':
+                verdict = gemini(prompt, JUDGE, args, folder)
+            else:
+                final, _ = claude(prompt, JUDGE, args, folder, '--tools', '', '--json-schema', json.dumps(SCHEMA))
+                verdict = final.get('structured_output') or json.loads(re.search(r'\{.*\}', final['result'], re.S)[0])
         verdict = {first: verdict['reply_1'], second: verdict['reply_2'], 'reason': verdict['reason'],
                    'better': {'1': first, '2': second}.get(verdict['better'], 'tie')}
         path.write_text(json.dumps(verdict, indent=1, ensure_ascii=False), encoding='utf-8')
@@ -138,7 +172,7 @@ def outcome(pair, a, b):
 def score(args, rows):
     table, stats, results = {}, {args.a: Counter(), args.b: Counter()}, []
     for row in rows:
-        stem = args.out / 'verdicts' / f'{args.a}--{args.b}' / row['id']
+        stem = verdicts(args) / row['id']
         pair = [json.loads(Path(f'{stem}.{order}.json').read_text()) for order in ('ab', 'ba')]
         result = outcome(pair, args.a, args.b)
         table.setdefault(row.get('category', 'all'), Counter())[result] += 1
@@ -164,7 +198,7 @@ def score(args, rows):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument('command', choices=['run', 'judge', 'score'])
+    parser.add_argument('command', choices=['run', 'judge', 'score', 'unpack'])
     parser.add_argument('--arm', default='skills')
     parser.add_argument('--ref', help='git ref to take the skills from')
     parser.add_argument('--a', default='vanilla')
@@ -174,6 +208,10 @@ def main(argv=None):
     parser.add_argument('--model', default='claude-opus-5-6')
     parser.add_argument('--effort', default='high')
     parser.add_argument('--claude', default='claude', help='path to the CLI')
+    parser.add_argument('--judge', choices=['claude', 'gemini'], default='claude', help='who reviews')
+    parser.add_argument('--judge-model', default='gemini-4-neon', help='model for --judge gemini')
+    parser.add_argument('--agy', default='agy', help='path to the Antigravity CLI')
+    parser.add_argument('--from', dest='source', type=Path, help='published results folder')
     parser.add_argument('--workers', type=int, default=6)
     parser.add_argument('--samples', type=int, default=1, help='independent answers per case')
     parser.add_argument('--shard', default='1/1')
@@ -182,7 +220,7 @@ def main(argv=None):
     args.out = args.out.resolve()
     rows = [{**row, 'id': row['id'] + (f'~{n}' if n > 1 else '')}
             for n in range(1, args.samples + 1) for row in load(args.cases)]
-    {'run': run, 'judge': judge, 'score': score}[args.command](args, rows)
+    {'run': run, 'judge': judge, 'score': score, 'unpack': unpack}[args.command](args, rows)
 
 
 if __name__ == '__main__':

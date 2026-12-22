@@ -27,6 +27,9 @@ a small one like "free" or "I always". Missing something? Ask, or leave a [blank
 5. **Kill the tempting lie.** A fake rival, fake deadline or "legal is on it"
    hands them the deal the day it surfaces. Name the honest line that does the same job.
 
+6. **Refusing? Offer the path.** Say what you can do, on which event, and ask
+   for a date back.
+
 ## Stop signs
 
 - They said stop, remove me or don't reply: no message, on any channel.
@@ -39,7 +42,7 @@ a small one like "free" or "I always". Missing something? Ask, or leave a [blank
 |---|---|
 | Discount, lowball, rival quote, price rise | price-anchor |
 | Deadline, threat, insult, scope grab, unpaid invoice | frame-control |
-| Too good, too fast, too secret, odd questions | dark-tactics-defense |
+| Too good, too fast, too secret, guilt, odd questions, one more small ask | dark-tactics-defense |
 | Procurement, finance, a champion who must sell it inside | client-archetypes |
 | Silence, vague signals, "interesting" | reading-people |
 | "Let me think", "bad timing", "ask my partner" | objection-slayer |

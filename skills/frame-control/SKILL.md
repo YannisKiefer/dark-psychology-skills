@@ -30,11 +30,15 @@ a small one like "free" or "I always". Missing something? Ask, or leave a [blank
 3. **Turn the demand into a choice.** "I can finish what we agreed for the
    balance, or quote the extra work separately."
 4. **Tie money to an event.** "Files on Tuesday, balance on Tuesday."
-   A date and a trigger beat "as soon as possible".
+   A date and a trigger beat "as soon as possible". New work waits until
+   overdue money has landed.
 5. **Use real authority.** "My partner signs too, so you'll have an answer
    tomorrow." True, and it can't be bullied.
 6. **Slow the clock.** They speed up, you get shorter and calmer.
    "I can't confirm that tonight. I'm available at 9."
+
+7. **Give them a reason to comply.** Release the fair part on a clear event and
+   ask for a date back. A bare refusal leaves them nothing to say yes to.
 
 ## Lines for ugly moments
 
@@ -51,6 +55,9 @@ a small one like "free" or "I always". Missing something? Ask, or leave a [blank
 - A threat you won't carry out. One called bluff ends your leverage.
 - Paying for calm. The next demand arrives sooner.
 - Explaining why you need this settled. That is the lever they lacked.
+- Offering the exit, such as a refund date, when the user needs the deal.
+- A cold no to a customer worth keeping. Add something that costs little, such
+  as a call, if the user can offer it.
 
 ## Reply shape
 

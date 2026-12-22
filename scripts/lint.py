@@ -22,7 +22,7 @@ for path in sorted((ROOT / 'skills').glob('*')):
         errors.append(f'{name}: {len(text.split())} words, keep it under 650')
     if '**Facts come from the user.**' not in text:
         errors.append(f'{name}: missing the fact rule')
-    if name not in ('deal-router', 'operator-mindset') and '## What kills it' not in text and '## Name the play' not in text:
+    if name not in ('deal-router', 'operator-mindset', 'dark-tactics-defense') and '## What kills it' not in text:
         errors.append(f'{name}: missing "What kills it"')
 
 

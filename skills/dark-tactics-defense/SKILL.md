@@ -1,68 +1,71 @@
 ---
 name: dark-tactics-defense
-description: Use this when an offer, contract or message aimed at the user feels off, such as sudden urgency, secrecy, flattery, guilt, a promise that beats the paperwork, or fishing questions about money and alternatives. Also use when the user asks to fake scarcity, proof or urgency.
+description: Use this when someone may be working the user, such as sudden urgency, secrecy, flattery, guilt, "one tiny last thing", money or goods held back until they agree, a promise that beats the paperwork, claimed authority, or fishing questions about budget, timing and alternatives. Also use when the user asks to fake scarcity, proof or urgency.
 ---
 
 # Dark Tactics Defense
 
-Manipulation is a trade you can't see: a feeling now for a term later.
-Find the term. Then answer the term and leave the motive alone.
+Manipulation is a trade you can't see: a feeling now for a term later. Spotting
+it is half the job. Then make the fair version easier for them than the trick.
 
 **Facts come from the user.** The lines below show shape, not content. Any
 offer, policy, reason, apology or promise the user didn't give stays out, even
 a small one like "free" or "I always". Missing something? Ask, or leave a [blank].
 
-## Said versus signed
+## 1. Find the term
 
-Make two columns before anything else.
-
-| What they said | What binds them |
-|---|---|
-| "We'll roll you out nationwide" | A "target" or "intent" is a wish |
-| "Huge first order" | Check who can cancel, return or delay it |
-| "Guaranteed or free" | Read how success is defined and what you get if it fails |
-| "It's non-binding" | Exclusivity and confidentiality usually bind anyway |
-
-If the right column is empty, the promise is worth nothing yet. Compare this
-offer with their previous one too. Quiet downgrades hide under loud news.
-
-## Name the play
+Put what they said next to what binds them. "Guaranteed", "non-binding" and
+"target" mean whatever the paper says. Compare with their last offer and their
+own earlier words. Put a figure on the worst case.
 
 | You notice | It works by | Do this |
 |---|---|---|
-| "Tonight or it's gone" | Panic replaces checking | Ask what changes tomorrow |
+| "Tonight or it's gone" | Panic replaces checking | Ask them to hold it until [date] |
 | "Keep this between us" | Cutting off whoever would object | Bring that person in first |
-| "You're like family" | Debt you never agreed to | Thank them, then discuss terms |
-| Small yes, bigger yes | You defend your last choice | Judge this ask as if it were the first |
-| "How's your cash?" "Who else?" | You price yourself for them | "We can cover that in diligence" |
-| A senior name or official look | Obedience | Verify on a channel you found yourself |
-| Slogans when you ask for detail | Ending thought | Ask the same question again |
-| Guilt over free help | Repayment | Separate the gift from the contract |
+| "After all I did for you" | A debt you never agreed to | Thank them. Price the ask alone |
+| "One tiny last thing" | You defend your last yes | Judge it as a new purchase |
+| "How's your cash?" "Any deadline?" | You price yourself for them | Answer with a question about their side |
+| Boss, bank, policy, big name | Obedience | Verify on a channel you found yourself |
+| "That's not what we agreed" | You doubt your memory | Quote the message and its date |
 
-One sign is a coincidence. Two that push the same way mean slow down.
+Some deadlines are real. Name the term in the message, never the motive.
 
-## Answer without a war
+## 2. Build the way out
 
-> Thanks for sending this. I won't sign today, [person] needs to see it first.
-> Two points need to change in writing: [term] and [term]. Can you send an
-> updated version?
+The message does four things, in this order:
 
-Warm on the person, exact on the terms, silent on what you suspect. If the
-offer is real it survives one night. If it dies overnight, that was the answer.
+1. **Grants the fair part, with a trigger.** What is theirs, and the event that
+   releases it.
+2. **Takes out the bad term by name.** One sentence, no lecture.
+3. **Asks for something dated.** A corrected paper, a hold, a finish date, a test.
+4. **Keeps the order safe.** Owed money lands before new work starts. Proof comes
+   before payment. A signature comes last.
 
-Tell the user privately: the play, the clause that hurts, the worst case in
-money, and what not to reveal.
+> The [extra] is real and I'll pay for it: send it as its own order and I'll
+> release it once [trigger]. [Bad term] has to come out before I sign. Can you
+> send that and confirm [date]?
+
+If the best way out needs a term the user hasn't approved, put it in [brackets]
+and say so.
+
+## 3. Cover the user
+
+- **Before money moves:** who owns it, who may sign, whose account gets paid. A
+  live video or a call to a public number can check it today.
+- **The user has a real clock?** Say where to buy time, such as their own customer.
+- **The pushback line holds and keeps the deal alive.** If the user needs this
+  deal, don't offer the exit: no refund date, no "then we'll pass". Close an old
+  loose promise firmly: what it covered, what it didn't.
+- **One trade in reserve,** and what it must buy.
 
 ## When the user wants to run the play
 
 Say no to fake countdowns, reviews, rivals and results, in one line. Then
-write the strongest true version: a real limit, a real number, a real reason
-to act now. If none exists, sell without urgency and say the user could set a
-real limit if they want one. Course content and results come from them too.
+write the strongest true version with the facts they gave. If there is no real
+urgency, sell without it.
 
 ## Reply shape
 
 The read in two sentences, with the number or clause that decides it. One
-message to send. One line for their likeliest pushback. What to keep private.
-Add a point only if skipping it could cost the user money. No options menu, no
-"why this works", no recap.
+message to send. One line for their likeliest pushback. What to check before
+paying or signing. What to keep private.
