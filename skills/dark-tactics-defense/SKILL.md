@@ -14,8 +14,8 @@ a small one like "free" or "I always". Missing something? Ask, or leave a [blank
 
 ## 1. Find the term
 
-Put what they said next to what binds them. "Guaranteed", "non-binding" and
-"target" mean whatever the paper says. Compare with their last offer and their
+Put what they said next to what binds them. "Guaranteed" and "target"
+mean whatever the paper says. Compare with their last offer and their
 own earlier words. Put a figure on the worst case.
 
 | You notice | It works by | Do this |
@@ -34,8 +34,8 @@ Some deadlines are real. Name the term in the message, never the motive.
 
 The message does four things, in this order:
 
-1. **Grants the fair part, with a trigger.** What is theirs, and the event that
-   releases it.
+1. **Grants the fair part, with a trigger.** What is theirs, the event that
+   releases it, and a reason they can repeat to their boss or crew.
 2. **Takes out the bad term by name.** One sentence, no lecture.
 3. **Asks for something dated.** A corrected paper, a hold, a finish date, a test.
 4. **Keeps the order safe.** Owed money lands before new work starts. Proof comes
@@ -51,8 +51,9 @@ and say so.
 ## 3. Cover the user
 
 - **Before money moves:** who owns it, who may sign, whose account gets paid. A
-  live video or a call to a public number can check it today.
-- **The user has a real clock?** Say where to buy time, such as their own customer.
+  live video or a call to a public number checks it.
+- **Plan B, started today.** Where to buy time, who else could deliver if they
+  refuse.
 - **The pushback line holds and keeps the deal alive.** If the user needs this
   deal, don't offer the exit: no refund date, no "then we'll pass". Close an old
   loose promise firmly: what it covered, what it didn't.
@@ -60,9 +61,8 @@ and say so.
 
 ## When the user wants to run the play
 
-Say no to fake countdowns, reviews, rivals and results, in one line. Then
-write the strongest true version with the facts they gave. If there is no real
-urgency, sell without it.
+Refuse fake countdowns, reviews, rivals and results in one line. Then write the
+strongest true version from their facts, without urgency if none is real.
 
 ## Reply shape
 

@@ -1,10 +1,13 @@
 """Run the whole benchmark offline against a stand-in for the claude CLI."""
 import contextlib
+import http.server
 import io
 import json
 from pathlib import Path
 import tempfile
+import threading
 import unittest
+from unittest import mock
 
 import bench
 
@@ -24,6 +27,31 @@ else:
     skilled = pathlib.Path(".claude/skills/deal-router/SKILL.md").exists()
     print(json.dumps({"type": "result", "result": "skilled" if skilled else "plain"}))
 '''
+
+
+@contextlib.contextmanager
+def fake_gemini():
+    """A local stand-in for the API that prefers the skilled reply in either position."""
+    class Handler(http.server.BaseHTTPRequestHandler):
+        def do_POST(self):
+            prompt = json.loads(self.rfile.read(int(self.headers['content-length'])))['contents'][0]['parts'][0]['text']
+            win = prompt.split('<reply_1>')[1].split('</reply_1>')[0].strip() == 'skilled'
+            verdict = {'reply_1': side(), 'reply_2': side(), 'better': '1' if win else '2', 'reason': 'r'}
+            body = json.dumps({'candidates': [{'content': {'parts': [{'text': json.dumps(verdict)}]}}]}).encode()
+            self.send_response(200)
+            self.send_header('content-length', str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
+        def log_message(self, *_):
+            pass
+    server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), Handler)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    try:
+        yield f'http://127.0.0.1:{server.server_port}'
+    finally:
+        server.shutdown()
+        server.server_close()
 
 
 def side(fails=()):
@@ -52,20 +80,17 @@ class BenchTest(unittest.TestCase):
             self.assertIn('| Replies with a critical failure | 6/6 | 0/6 |', text.getvalue())
 
     def test_second_judge_on_published_answers(self):
-        with tempfile.TemporaryDirectory() as work:
+        with tempfile.TemporaryDirectory() as work, fake_gemini() as url:
             work = Path(work)
-            (work / 'agy').write_text(FAKE.replace('if "--json-schema" in sys.argv', 'if "-p" in sys.argv')
-                                      .replace('print(json.dumps({"type": "result", "result": json.dumps(out), "structured_output": out}))',
-                                               'print("Here you go:", json.dumps(out))'))
-            (work / 'agy').chmod(0o755)
             (work / 'cases.jsonl').write_text(json.dumps({'id': 'c', 'category': 'price', 'prompt': 'p', 'must': ['a', 'b'], 'fail': ['x']}))
             (work / 'answers.jsonl').write_text('\n'.join(json.dumps(
                 {'case': 'c', 'arm': arm, 'sample': n, 'skills': [], 'answer': text})
                 for arm, text in (('plain', 'plain'), ('v2', 'skilled')) for n in (1, 2)))
             common = ['--cases', str(work / 'cases.jsonl'), '--out', str(work / 'runs'), '--samples', '2']
             bench.main(['unpack', '--from', str(work), *common])
-            pair = ['--a', 'plain', '--b', 'v2', '--judge', 'gemini', '--agy', str(work / 'agy'), *common]
-            bench.main(['judge', *pair])
+            pair = ['--a', 'plain', '--b', 'v2', '--judge', 'gemini', '--gemini-url', url, *common]
+            with mock.patch.dict('os.environ', GEMINI_API_KEY='test'):
+                bench.main(['judge', *pair])
             text = io.StringIO()
             with contextlib.redirect_stdout(text):
                 bench.main(['score', *pair])

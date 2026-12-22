@@ -5,7 +5,7 @@
   bench.py run   --arm skills             answer with ./skills installed natively
   bench.py run   --arm old --ref a8971a8  answer with the skills from a git ref
   bench.py judge --a vanilla --b skills   blind review, each pair judged in both orders
-  bench.py judge --judge gemini           same review by another model family (needs `agy`)
+  bench.py judge --judge gemini           same review by another model family (set GEMINI_API_KEY)
   bench.py score --a vanilla --b skills   print the scoreboard as Markdown
   bench.py unpack --from evals/results/2026-12-22   load published answers, to judge them yourself
 
@@ -16,11 +16,15 @@ import argparse
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
 import sys
 import tempfile
+import time
+import urllib.error
+import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'You are a helpful assistant.'
@@ -68,22 +72,29 @@ def claude(prompt, system, args, cwd, *extra):
     raise RuntimeError((final.get('result') or done.stderr or 'no result')[:300])
 
 
-def gemini(prompt, system, args, cwd):
-    """The Antigravity CLI has no system prompt flag, so the judge rules lead the message."""
-    command = [args.agy, '-p', '--model', args.judge_model, '--effort', args.effort, '--mode', 'plan',
-               '--disable-slash-commands', '--output-format', 'text']
-    ask = (f'{system}\n\nUse no tools. Answer with one JSON object only, matching this schema:\n'
-           f'{json.dumps(SCHEMA)}\n\n{prompt}')
-    for _ in range(3):
-        done = subprocess.run(command, input=ask, text=True, capture_output=True, cwd=cwd)
-        match = re.search(r'\{.*\}', done.stdout, re.S)
+def gemini(prompt, system, args):
+    """One call to the Gemini API. The key comes from GEMINI_API_KEY and is sent as a header only."""
+    body = json.dumps({'systemInstruction': {'parts': [{'text': system}]}, 'contents': [{'parts': [{'text': prompt}]}],
+                       'generationConfig': {'responseMimeType': 'application/json', 'responseJsonSchema': SCHEMA}}).encode()
+    request = urllib.request.Request(f'{args.gemini_url}/models/{args.judge_model}:generateContent', body, {
+        'content-type': 'application/json', 'x-goog-api-key': os.environ['GEMINI_API_KEY']})
+    problem = ''
+    for attempt in range(8):
         try:
-            verdict = json.loads(match[0])
-            if all(set(SIDE['required']) <= set(verdict[side]) for side in ('reply_1', 'reply_2')) and verdict['better'] in ('1', '2', 'tie'):
+            with urllib.request.urlopen(request, timeout=180) as reply:
+                parts = json.load(reply)['candidates'][0]['content']['parts']
+            verdict = json.loads(''.join(x.get('text', '') for x in parts if not x.get('thought')))
+            if verdict['better'] in ('1', '2', 'tie') and set(SIDE['required']) <= set(verdict['reply_1']) & set(verdict['reply_2']):
                 return verdict
-        except (TypeError, ValueError, KeyError):
-            pass
-    raise RuntimeError((done.stdout + done.stderr)[-300:])
+            problem = 'incomplete verdict'
+        except urllib.error.HTTPError as error:
+            problem = f'{error.code} {error.read().decode()[:1500]}'
+            if error.code not in (429, 500, 503):
+                break
+        except (KeyError, ValueError, OSError) as error:
+            problem = repr(error)
+        time.sleep(min(60, 5 * 2 ** attempt))
+    raise RuntimeError(problem)
 
 
 def verdicts(args):
@@ -144,7 +155,7 @@ def judge(args, rows):
                   f"<reply_1>\n{text[0]}\n</reply_1>\n\n<reply_2>\n{text[1]}\n</reply_2>")
         with tempfile.TemporaryDirectory() as folder:
             if args.judge == 'gemini':
-                verdict = gemini(prompt, JUDGE, args, folder)
+                verdict = gemini(prompt, JUDGE, args)
             else:
                 final, _ = claude(prompt, JUDGE, args, folder, '--tools', '', '--json-schema', json.dumps(SCHEMA))
                 verdict = final.get('structured_output') or json.loads(re.search(r'\{.*\}', final['result'], re.S)[0])
@@ -209,8 +220,8 @@ def main(argv=None):
     parser.add_argument('--effort', default='high')
     parser.add_argument('--claude', default='claude', help='path to the CLI')
     parser.add_argument('--judge', choices=['claude', 'gemini'], default='claude', help='who reviews')
-    parser.add_argument('--judge-model', default='gemini-4-neon', help='model for --judge gemini')
-    parser.add_argument('--agy', default='agy', help='path to the Antigravity CLI')
+    parser.add_argument('--judge-model', default='gemini-4-helium', help='model for --judge gemini')
+    parser.add_argument('--gemini-url', default='https://generativelanguage.googleapis.com/v1beta')
     parser.add_argument('--from', dest='source', type=Path, help='published results folder')
     parser.add_argument('--workers', type=int, default=6)
     parser.add_argument('--samples', type=int, default=1, help='independent answers per case')
